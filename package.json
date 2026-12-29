@@ -1,0 +1,14 @@
+{
+  "name": "fluently",
+  "version": "2.2.0",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test tests/*.test.cjs",
+    "test:e2e": "for t in smoke writing readlisten admin dania providers billing listall visual pcscroll bankchart mock f3 promo tools; do node tests/e2e/$t.cjs || exit 1; done"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
